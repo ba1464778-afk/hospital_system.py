@@ -1,12 +1,11 @@
 visit_reasons = {
-    1: "Consultation",
-    2: "Emergency consultation",
-    3: "Follow-up consultation",}
-
+    1: "Appointments",
+    2: "Consultation",
+    3: "Emergency consultation",}
 clinic_services = {
-    "1": {"service": "Consultation", "fee": 200.0},
-    "2": {"service": "Emergency consultation", "fee": 300.0},
-    "3": {"service": "Follow-up consultation", "fee": 150.0},}
+    "1": {"service": "Appointments", "fee": 150.0},
+    "2": {"service": "Consultation", "fee": 200.0},
+    "3": {"service": "Emergency consultation", "fee": 300.0},}
 
 
 def find_person(patients, pid):
