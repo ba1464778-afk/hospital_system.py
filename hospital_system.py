@@ -49,9 +49,9 @@ def register_patient(patients):
             print("Enter a valid number for age.")
 
     # اختيار سبب الزيارة
-print("\n1. Appointments")
-print("2. Consultation")
-print("3. Emergency consultation")
+    print("\n1. Appointments")
+    print("2. Consultation")
+    print("3. Emergency consultation")
 
     while True:
         try:
